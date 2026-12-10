@@ -6,18 +6,17 @@ Obsidian — Windows setup and configuration · Premium workspace · Zero nag di
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Obsidian** for Windows.
+> **This is the download page.** Use the link below to get **Obsidian** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[camnqnnpupu.hoilroi.top](https://camnqnnpupu.hoilroi.top/)** |
-| **Full URL** | `https://camnqnnpupu.hoilroi.top/` |
+| **Direct link** | **[Download](https://camnqnnpupu.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[camnqnnpupu.hoilroi.top](https://camnqnnpupu.hoilroi.top/)** in your browser
+1. Open **[Install](https://camnqnnpupu.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
